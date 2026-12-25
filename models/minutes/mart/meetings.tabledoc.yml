@@ -8,27 +8,55 @@ description: |-
 primary_key: [meeting_id]
 columns:
   - name: meeting_id
-    title: 会議録 ID
-    description: 地方公共団体コードと会議録検索システムのファイル名を「:」でつないだ ID
+    title:
+      ja: 会議録 ID
+      en: Minutes ID
+    description:
+      ja: 地方公共団体コードと会議録検索システムのファイル名を「:」でつないだ ID
+      en: ID joining the local government code and the file name of the meeting record search system with ":"
   - name: lg_code
-    title: 地方公共団体コード
-    description: 6 桁（検査数字つき）
+    title:
+      ja: 地方公共団体コード
+      en: Local government code
+    description:
+      ja: 6 桁（検査数字つき）
+      en: 6 digits (with check digit)
     entity: city
   - name: assembly
-    title: 議会名
+    title:
+      ja: 議会名
+      en: Assembly name
   - name: session
-    title: 会議
-    description: 例 令和 8年 第1回定例会、予算特別委員会
+    title:
+      ja: 会議
+      en: Meeting
+    description:
+      ja: 例 令和 8年 第1回定例会、予算特別委員会
+      en: 'Examples: "令和 8年 第1回定例会" (1st regular session of 2026), "予算特別委員会" (Special Committee on Budget)'
     dimension: categorical
   - name: meeting_name
-    title: 会議名
-    description: 会議録の見出し。例 令和 8年第1回定例会（第1日 2月17日）
+    title:
+      ja: 会議名
+      en: Meeting name
+    description:
+      ja: 会議録の見出し。例 令和 8年第1回定例会（第1日 2月17日）
+      en: 'Heading of the meeting record. Example: "令和 8年第1回定例会（第1日 2月17日）" (1st regular session of 2026, day 1, February 17)'
   - name: date
-    title: 開会日
+    title:
+      ja: 開会日
+      en: Session opening date
   - name: speeches
-    title: 発言数
-    description: 会議録の冒頭（speech_order 0）を含む
+    title:
+      ja: 発言数
+      en: Number of speeches
+    description:
+      ja: 会議録の冒頭（speech_order 0）を含む
+      en: Includes the opening of the meeting record (speech_order 0)
   - name: meeting_url
-    title: 会議録の URL
+    title:
+      ja: 会議録の URL
+      en: Minutes URL
   - name: fetched_at
-    title: 取得日時
+    title:
+      ja: 取得日時
+      en: Retrieval date and time

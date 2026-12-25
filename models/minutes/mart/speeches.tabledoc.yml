@@ -9,31 +9,65 @@ description: |-
 primary_key: [speech_id]
 columns:
   - name: speech_id
-    title: 発言 ID
-    description: 会議録 ID と発言番号を「:」でつないだ ID
+    title:
+      ja: 発言 ID
+      en: Speech ID
+    description:
+      ja: 会議録 ID と発言番号を「:」でつないだ ID
+      en: ID joining the meeting record ID and the speech number with ":" (colon)
   - name: meeting_id
-    title: 会議録 ID
-    description: minutes.meetings と結合できる
+    title:
+      ja: 会議録 ID
+      en: Minutes ID
+    description:
+      ja: minutes.meetings と結合できる
+      en: Can be joined with minutes.meetings
   - name: lg_code
-    title: 地方公共団体コード
+    title:
+      ja: 地方公共団体コード
+      en: Local government code
     entity: city
   - name: assembly
-    title: 議会名
+    title:
+      ja: 議会名
+      en: Assembly name
   - name: date
-    title: 開会日
+    title:
+      ja: 開会日
+      en: Session opening date
   - name: meeting_name
-    title: 会議名
+    title:
+      ja: 会議名
+      en: Meeting name
   - name: speech_order
-    title: 発言番号
-    description: 会議録の中での順番。0 は会議録の冒頭
+    title:
+      ja: 発言番号
+      en: Speech number
+    description:
+      ja: 会議録の中での順番。0 は会議録の冒頭
+      en: Order within the meeting record. 0 is the opening of the meeting record
   - name: speaker
-    title: 発言者
-    description: 会議録の表記のまま。例 鈴木まさし議長、１９番（西村ちほ議員）、青木英二区長
+    title:
+      ja: 発言者
+      en: Speaker
+    description:
+      ja: 会議録の表記のまま。例 鈴木まさし議長、１９番（西村ちほ議員）、青木英二区長
+      en: 'As written in the meeting record. Examples: "鈴木まさし議長" (chair), "１９番（西村ちほ議員）" (member No. 19), "青木英二区長" (ward mayor)'
   - name: speech
-    title: 発言
-    description: 発言の本文。発言者の表記は除く
+    title:
+      ja: 発言
+      en: Speech
+    description:
+      ja: 発言の本文。発言者の表記は除く
+      en: Body of the statement. Excludes the speaker notation
   - name: speech_url
-    title: 発言の URL
-    description: 会議録検索システムでこの発言の位置を開く URL
+    title:
+      ja: 発言の URL
+      en: Speech URL
+    description:
+      ja: 会議録検索システムでこの発言の位置を開く URL
+      en: URL that opens the position of this speech in the meeting record search system
   - name: fetched_at
-    title: 取得日時
+    title:
+      ja: 取得日時
+      en: Retrieval date and time
